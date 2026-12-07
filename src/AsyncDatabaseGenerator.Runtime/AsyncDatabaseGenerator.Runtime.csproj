@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AsyncDatabaseGenerator.Runtime</AssemblyName>
+    <RootNamespace>AsyncDatabaseGenerator.Runtime</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../AsyncDatabaseGenerator.Abstractions/AsyncDatabaseGenerator.Abstractions.csproj" />
+    <PackageReference Include="Dapper" Version="2.1.66" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.0" />
+  </ItemGroup>
+</Project>

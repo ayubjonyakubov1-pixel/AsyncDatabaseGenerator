@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>AsyncDatabaseGenerator.Cli</AssemblyName>
+    <RootNamespace>AsyncDatabaseGenerator.Cli</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../AsyncDatabaseGenerator.Abstractions/AsyncDatabaseGenerator.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

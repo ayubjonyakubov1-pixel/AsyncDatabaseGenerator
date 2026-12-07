@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AsyncDatabaseGenerator.Abstractions</AssemblyName>
+    <RootNamespace>AsyncDatabaseGenerator.Abstractions</RootNamespace>
+  </PropertyGroup>
+</Project>
