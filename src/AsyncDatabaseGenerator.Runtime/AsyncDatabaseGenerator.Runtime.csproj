@@ -4,6 +4,7 @@
     <RootNamespace>AsyncDatabaseGenerator.Runtime</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="2.1.14" />
     <ProjectReference Include="../AsyncDatabaseGenerator.Abstractions/AsyncDatabaseGenerator.Abstractions.csproj" />
     <PackageReference Include="Dapper" Version="2.1.66" />
     <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.0" />

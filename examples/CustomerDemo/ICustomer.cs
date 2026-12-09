@@ -1,3 +1,5 @@
+#nullable enable
+
 namespace CustomerDemo;
 
 public interface ICustomer

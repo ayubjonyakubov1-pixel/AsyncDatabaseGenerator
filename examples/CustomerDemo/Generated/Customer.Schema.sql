@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS "Customer" (
+    "Id" INTEGER PRIMARY KEY AUTOINCREMENT,
+    "Name" TEXT NOT NULL,
+    "Email" TEXT,
+    "Balance" REAL NOT NULL,
+    "CreatedAt" TEXT NOT NULL
+);
