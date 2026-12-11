@@ -31,6 +31,19 @@ dotnet run --project src/AsyncDatabaseGenerator.Cli -- \
 
 CLI не перезаписывает существующие файлы без `--force`.
 
+## Android APK
+
+Для сборки нужны .NET 10 SDK, Java 17 и workload MAUI Android:
+
+```bash
+dotnet workload install maui-android
+dotnet publish src/AsyncDatabaseGenerator.Mobile/AsyncDatabaseGenerator.Mobile.csproj \
+  -f net10.0-android -c Debug -p:AndroidPackageFormat=apk
+```
+
+Debug-подписанный APK появится в `src/AsyncDatabaseGenerator.Mobile/bin/Debug/net10.0-android/publish/`.
+Для публикации в магазине настройте отдельную release-подпись. GitHub Actions сохраняет APK как артефакт workflow.
+
 ## Важно об ASYNC
 
 Microsoft.Data.Sqlite выполняет async ADO.NET операции синхронно. Task-based API не означает настоящего асинхронного дискового I/O. Это ограничение явно учитывается в архитектуре.
