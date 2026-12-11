@@ -1,3 +1,5 @@
+using Android.App;
+
 namespace AsyncDatabaseGenerator.Mobile;
 
 [Activity(Theme = "@style/Maui.SplashTheme", MainLauncher = true,

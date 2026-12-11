@@ -1,3 +1,6 @@
+using Android.App;
+using Android.Runtime;
+
 namespace AsyncDatabaseGenerator.Mobile;
 
 [Application]
